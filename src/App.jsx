@@ -1,25 +1,31 @@
-import { useState } from 'react'
-import './App.css'
-
-function Welcome (){
-  return <h2>welcome vishwas</h2>;
-}
-
-function Button(){
- return <button>Cilck me</button>
-}
+import { Welcome } from "./Welcome";
+import Button from "./Button";
+import { Hello, HelloWithoutJSX } from "./Hello";
+import { UserProfile } from "./UserProfile";
+import { ContactForm } from "./ContactForm";
+import { StyledForm } from "./StyledForm";
+import { CandidateProfile } from "./CandidateProfile";
+import "./App.css";
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <div>
-      <h1>codeevolution react course</h1>
-      <Welcome/>
-      <Button/>
+
+      <Welcome name = "bruce" alias = "Batman" />
+      <Welcome name = "clark" alias = "Superman" />
+      <Welcome name = "diana" alias = "Wonder Woman" />
+
+      <CandidateProfile />
+      <StyledForm />
+      <ContactForm />
+      <UserProfile />
+      <Hello />
+      <HelloWithoutJSX />
+      
+      <Button />
     </div>
-    
-  )
+  );
 }
 
-export default App
+export default App;
+
